@@ -75,6 +75,7 @@ More:
 
 These tools are designed to help individuals maintain control over their personal knowledge sphere. These platforms, offering an alternative to the popular Evernote service, enable users to record thoughts, capture information from various sources, and organize these snippets of knowledge in a way that best suits their unique cognitive and workflow preferences.
 
+- [EPUB Reader by Palingo](https://github.com/ashenp/palingo-epub-reader) ★0 - Local-only Manifest V3 EPUB reader browser extension for Chrome, Edge, and Firefox with search, highlights, notes, and Markdown export. [TS, MIT License].
 - [Joplin](https://github.com/laurent22/joplin) ★57232 - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. [TS, Other license].
 - [Koru](https://github.com/koruworks/mono) ★44 - Local-first, open-source workspace for notes, docs and files, built in Rust. No account required. Imports from Evernote, Notion, OneNote, Google Docs and Markdown. Runs on Windows and macOS. Website: <https://www.koru.do>. [Rust, Mozilla Public License 2.0].
 - [Logseq](https://github.com/logseq/logseq) ★45650 - A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: http://trello.com/b/8txSM12G/roadmap. [Clojure, GNU Affero General Public License v3.0].
