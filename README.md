@@ -112,6 +112,10 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 
 - [OpenPost](https://github.com/rodrgds/openpost) ★921 - Self-hosted social publishing tool for preparing, scheduling, and tracking posts across multiple networks. [Go, GNU Affero General Public License v3.0].
 
+### QR codes
+
+- [QRdx](https://github.com/qrdxinc/qrdx) ★41 - QR code platform with static and dynamic codes, scan analytics, hosted pages, a REST API, an image API, a CLI and a React library. Self-hostable with Docker Compose or Node.js. [TS, AGPL-3.0-or-later core; commercial business features in ee/].
+
 ### Invoicing (FreshBooks / QuickBooks alternatives)
 
 - [Crater](https://github.com/crater-invoice/crater) ★8363 - Open Source Invoicing Solution for Individuals & Businesses. [PHP, GNU Affero General Public License v3.0].
