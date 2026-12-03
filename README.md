@@ -282,6 +282,11 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 
 - [Hook0](https://github.com/hook0/hook0) ★1511 - Open-source webhook server written in Rust that helps you provide webhooks to your users. [🦀, Server Side Public License v1].
 
+### Link previews / URL unfurling (Embedly, Microlink, Iframely Cloud alternatives)
+
+- [embisto](https://github.com/pantafive/embisto) ★0 - Self-hosted link previews: a URL in, a preview card out, with oEmbed, Open Graph and an Iframely-compatible API. Runs as a single binary or as a Go library. [Go, MIT License].
+- [Iframely](https://github.com/itteco/iframely) ★1654 - The URL engine behind Iframely. Self-hosted parsers that turn links into metadata, previews and embeds. [JavaScript, MIT License].
+
 ### Tunneling / Domain Routing (Cloudflare Tunnel, ngrok alternatives)
 
 - [NSL.SH](https://nsl.sh) ([Source](https://github.com/Yundera/mesh-router-root) ★55) ★70 - Distributed domain routing for self-hosted services with automatic HTTPS, working behind NAT. Uses WireGuard and Caddy. [TS/Lua, MIT License].
