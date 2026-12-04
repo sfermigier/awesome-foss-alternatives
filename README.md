@@ -77,6 +77,7 @@ These tools are designed to help individuals maintain control over their persona
 
 - [Joplin](https://github.com/laurent22/joplin) ★57232 - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. [TS, Other license].
 - [Koru](https://github.com/koruworks/mono) ★44 - Local-first, open-source workspace for notes, docs and files, built in Rust. No account required. Imports from Evernote, Notion, OneNote, Google Docs and Markdown. Runs on Windows and macOS. Website: <https://www.koru.do>. [Rust, Mozilla Public License 2.0].
+- [Knovum](https://github.com/madebyzan/knovum) ★96 - Local-first desktop workspace for notes and research material. Recordings are transcribed on-device with speaker labels, answers cite the source note or page, and videos can be exported with burned-in subtitles. [Rust/TS, MIT].
 - [Logseq](https://github.com/logseq/logseq) ★45650 - A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: http://trello.com/b/8txSM12G/roadmap. [Clojure, GNU Affero General Public License v3.0].
 - [NoteGen](https://github.com/codexu/note-gen) ★13031 - A local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. [TS/Rust, GNU General Public License v3.0].
 - [Notesnook](https://github.com/streetwriters/notesnook) ★14953 - A fully open source & end-to-end encrypted note taking alternative to Evernote. [TS, GNU General Public License v3.0].
