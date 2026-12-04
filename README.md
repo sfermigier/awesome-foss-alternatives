@@ -126,7 +126,7 @@ Platforms for collecting, organizing, and prioritizing customer feedback, featur
 
 ### Freelance Marketplace (Upwork, Fiverr alternatives)
 
-- [Hyrde](https://github.com/AlfawakhryDev/hyrde) - AI-native freelance marketplace: a client describes an outcome and gets matched to an interview-vetted specialist, with no bidding. [TypeScript, AGPL-3.0 License].
+- [Hyrde](https://github.com/AlfawakhryDev/hyrde-oss) - AI-native freelance marketplace: a client describes an outcome and gets matched to an interview-vetted specialist, with no bidding. [TypeScript, AGPL-3.0 License].
 
 ## Web
 
