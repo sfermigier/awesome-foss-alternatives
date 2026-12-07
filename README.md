@@ -227,6 +227,7 @@ More:
 These tools provide a ready-made foundation for building SaaS applications, offering built-in authentication, billing, user management, and other common SaaS features out of the box. They serve as alternatives to proprietary boilerplates like ShipFast, Supastarter, and SaaS Pegasus.
 
 - [LastSaaS](https://github.com/jonradoff/lastsaas) ★182 - Open-source SaaS platform and boilerplate with built-in authentication, Stripe billing, user management, and admin dashboard. [Go, MIT License].
+- [next-vibe](https://github.com/techfreaque/next-vibe) ★4 - Open source TypeScript SaaS framework where one endpoint definition becomes a web page, CLI, MCP tool, AI tool and native screen, with built-in auth, billing, AI chat and admin panels. [TS, MIT / GPL-3.0].
 
 ## Platforms services and devops
 
