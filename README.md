@@ -48,6 +48,7 @@ The modern workplace often spans cities, countries, and even continents, making 
 
 Self-hosted tools that record meetings, produce transcripts and summaries, and keep the original recording.
 
+- [Stenografista](https://github.com/pantafive/stenografista) ★14 - macOS app that records both sides of a call with no bot joining, then transcribes it, tells speakers apart and writes a summary on the device with local models. [Swift, MIT License].
 - [Botik](https://github.com/777genius/discord-meeting-assistant) ★3 - Self-hosted Discord meeting assistant that records voice calls, posts transcripts and summaries, and answers questions about the meeting. [TS, Apache License 2.0].
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) ★1 - Linux desktop app that records both sides of any online meeting without a bot joining the call, and transcribes it locally with Whisper. [🐍, MIT License].
 - [Escriba](https://github.com/AlvaroGarrido10/escriba) ★0 - Chrome extension that records meetings in the browser (tab audio and microphone), transcribes them with your own Gemini API key and writes minutes. No server of its own. [JS, MIT License].
