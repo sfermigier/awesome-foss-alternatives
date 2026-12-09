@@ -342,6 +342,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 
 - [Kodama](https://github.com/optimiware/kodama) ★2 - API-first, multi-tenant software factory that runs containerized coding agents and pipelines with role-inbox human approvals, OIDC RBAC, a model gateway, and gitolite-style Git access rules. [Go, Apache License 2.0].
 - [Orbi](https://github.com/orbi-build/orbi) ★258 - Turns labeled GitHub Issues into pull requests: a coding agent implements and tests the change, a separate AI session reviews it, and a merge gate checks CI before merging. [🐍, GNU Affero General Public License v3.0].
+- [ProPR](https://github.com/integry/propr) ★52 - Runs coding agents in parallel, each in a separate Docker container and Git worktree, and turns labeled GitHub issues into reviewable pull requests. [TS, Apache License 2.0].
 
 
 ## Other lists of free / open source software
