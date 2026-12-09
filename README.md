@@ -140,6 +140,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 - [EspoCRM](https://github.com/espocrm/espocrm) ★3638 - EspoCRM – Open Source CRM Application. [PHP, GNU Affero General Public License v3.0].
 - [Warpdrive](https://github.com/sneg55/warpdrive) ★927 - Self-hosted CRM for business development: sales pipeline, deal workspace, contacts, and two-way Gmail sync. Alternative to Pipedrive. [TS, MIT License].
 - [Relaticle](https://github.com/relaticle/relaticle) ★1855 - Open-source CRM with a built-in AI assistant and an MCP server for AI agents. Self-host with Docker. Alternative to HubSpot and Attio. [PHP, GNU Affero General Public License v3.0].
+- [supacrm](https://github.com/alexandre-sarfati/supacrm) ★1 - Open-source CRM your AI assistant reads and writes over MCP: one row per person, everything said with them, and the reminders you set. Self-host with Node and Postgres. [TS, GNU Affero General Public License v3.0].
 
 ### Revenue Intelligence / Product-Led Sales (Pocus, Common Room alternatives)
 
