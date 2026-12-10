@@ -114,7 +114,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 
 ### QR codes
 
-- [QRdx](https://github.com/qrdxinc/qrdx) ★41 - QR code platform with static and dynamic codes, scan analytics, hosted pages, a REST API, an image API, a CLI and a React library. Self-hostable with Docker Compose or Node.js. [TS, AGPL-3.0-or-later core; commercial business features in ee/].
+- [QRdx](https://github.com/qrdxinc/qrdx) ★47 - QR code platform with static and dynamic codes, scan analytics, hosted pages, a REST API, an image API, a CLI and a React library. Self-hostable with Docker Compose. [TS, AGPL-3.0-or-later core; commercial business features in ee/].
 
 ### Invoicing (FreshBooks / QuickBooks alternatives)
 
