@@ -361,3 +361,4 @@ This it not the first list of free / open source software. Here are some other l
 - [Open-source alternatives](https://opensource.builders/)
 - [PickYourTech](https://www.pickyourtech.com) - Catalog of open-source projects, categorized with detailed metadata and open-source alternatives to popular SaaS platforms.
 - [os-alt](https://code-rho-dun.vercel.app) - Directory of paid SaaS with strictly self-hostable open-source alternatives, listing setup-time score, monthly self-host cost estimate, and migration sketch per tool.
+- [Free No-Ads Tools 2026](https://github.com/Aa8601213213/free-no-ads-tools-2026) - Bilingual (English & Chinese) curated directory of free, open-source, zero-ad alternatives to common paid desktop & web apps, with side-by-side comparison guides ([Web Directory](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/)).
