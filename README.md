@@ -116,6 +116,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 
 - [Crater](https://github.com/crater-invoice/crater) ★8363 - Open Source Invoicing Solution for Individuals & Businesses. [PHP, GNU Affero General Public License v3.0].
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ★10604 - A source-available invoice, quote, project and time-tracking app built with Laravel. [PHP, Other license].
+- [RuleFolio](https://github.com/abhishm23/RuleFolio) ★0 - Browser-local workbench for deterministic trial balance checks, 13-week cash flow, FIFO/FEFO stock, marketplace margins, macro-free XLSX cleanup, and GST invoicing drafts with zero server uploads. [TS, MIT License].
 - [SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) ★990 - Simple and elegant invoicing solution. [PHP, MIT License].
 
 ### Point of Sale (Square POS / Clover alternatives)
