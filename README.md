@@ -111,6 +111,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 ### Social media management (Buffer, Hootsuite alternatives)
 
 - [OpenPost](https://github.com/rodrgds/openpost) ★921 - Self-hosted social publishing tool for preparing, scheduling, and tracking posts across multiple networks. [Go, GNU Affero General Public License v3.0].
+- [Zilfu](https://github.com/zilfu/app) ★2 - Social media scheduler for Instagram, Threads, Facebook, TikTok, YouTube, LinkedIn, Pinterest and X, with analytics, a unified inbox, approvals, a REST API, a CLI and an MCP server. [PHP, GNU Affero General Public License v3.0].
 
 ### Invoicing (FreshBooks / QuickBooks alternatives)
 
