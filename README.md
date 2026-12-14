@@ -141,6 +141,12 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 - [Warpdrive](https://github.com/sneg55/warpdrive) ★927 - Self-hosted CRM for business development: sales pipeline, deal workspace, contacts, and two-way Gmail sync. Alternative to Pipedrive. [TS, MIT License].
 - [Relaticle](https://github.com/relaticle/relaticle) ★1855 - Open-source CRM with a built-in AI assistant and an MCP server for AI agents. Self-host with Docker. Alternative to HubSpot and Attio. [PHP, GNU Affero General Public License v3.0].
 
+### GRC / Compliance (Vanta, Drata alternatives)
+
+Self-hosted tools for governance, risk and compliance work, such as ISO 27001, NIS2 and SOC 2 preparation. Alternatives to Vanta, Drata and Eramba.
+
+- [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) ★1 - Free, open-source, self-hosted governance, risk and compliance platform: control library, risk register, policies, evidence and audit preparation, with ISO 27001, NIS2 and SOC 2 (partial) as starting frameworks. [TS, AGPL-3.0].
+
 ### Revenue Intelligence / Product-Led Sales (Pocus, Common Room alternatives)
 
 Tools that turn product-usage data into buying, expansion, and churn signals and route the warmest accounts to sales. Alternatives to proprietary PLG-signal platforms such as Pocus and Common Room.
