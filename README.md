@@ -361,3 +361,5 @@ This it not the first list of free / open source software. Here are some other l
 - [Open-source alternatives](https://opensource.builders/)
 - [PickYourTech](https://www.pickyourtech.com) - Catalog of open-source projects, categorized with detailed metadata and open-source alternatives to popular SaaS platforms.
 - [os-alt](https://code-rho-dun.vercel.app) - Directory of paid SaaS with strictly self-hostable open-source alternatives, listing setup-time score, monthly self-host cost estimate, and migration sketch per tool.
+- [Awesome Open Source Apps](https://github.com/open-lists/awesome-open-source-apps) ★0 - Open-source apps for everyday use on macOS, Windows, Linux, Android and iOS. [Creative Commons Zero v1.0 Universal].
+- [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics) ★0 - Web and product analytics that work without cookies or run on your own server, with the SDKs and tools around them. [Creative Commons Zero v1.0 Universal].
