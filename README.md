@@ -259,6 +259,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 ### AI/LLM API Gateway (OpenAI, proprietary LLM API gateway alternatives)
 
 - [OpenPaths](https://openpaths.io) - Open source model router with universal API for LLMs. Route requests across multiple AI providers with a single unified endpoint.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway (OpenAI/Anthropic/DeepSeek compatible) with upstream key pooling, hold-then-settle prepaid billing, per-user quotas, and admin console (Go + React, MIT). [Demo](https://demo.ai.dtok.io)
 
 ### Backend-as-a-Service (Firebase alternatives)
 
