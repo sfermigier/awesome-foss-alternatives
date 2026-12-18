@@ -112,6 +112,10 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 
 - [OpenPost](https://github.com/rodrgds/openpost) ★921 - Self-hosted social publishing tool for preparing, scheduling, and tracking posts across multiple networks. [Go, GNU Affero General Public License v3.0].
 
+### AI video production (Higgsfield alternatives)
+
+- [Looptake](https://github.com/loruorg/looptake) ★0 - Open-source AI video studio with every Higgsfield feature. Makes clips, UGC ads, music videos, trailers, short films and whole series with the same cast in every shot. Self-host it with Docker and your own provider keys or local models. Website: <https://looptake.com>. [Rust/TS, GNU Affero General Public License v3.0].
+
 ### Invoicing (FreshBooks / QuickBooks alternatives)
 
 - [Crater](https://github.com/crater-invoice/crater) ★8363 - Open Source Invoicing Solution for Individuals & Businesses. [PHP, GNU Affero General Public License v3.0].
