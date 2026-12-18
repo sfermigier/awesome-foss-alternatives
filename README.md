@@ -281,6 +281,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 ### Webhooks notifications (Svix, HostedHooks alternatives)
 
 - [Hook0](https://github.com/hook0/hook0) ★1511 - Open-source webhook server written in Rust that helps you provide webhooks to your users. [🦀, Server Side Public License v1].
+- [Outpost](https://github.com/hookdeck/outpost) ★1105 - Open-source outbound webhooks and event destinations infrastructure built by Hookdeck. [Go, Apache License 2.0].
 
 ### Tunneling / Domain Routing (Cloudflare Tunnel, ngrok alternatives)
 
