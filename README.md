@@ -22,6 +22,7 @@ This is a work in progress. Please contribute!
 
 These platforms, providing alternatives to widely-used services like Slack and Discord, offer features ranging from real-time messaging and file sharing, to video conferencing and task management.
 
+- [Alook](https://github.com/alookai/alook) ★1689 - Open-source team and community chat platform ([alook.ai](https://alook.ai)) with unlimited channels, DMs, zero per-seat fees, and optional local coding agent collaboration. [TS, Apache License 2.0].
 - [Element](https://github.com/vector-im/element-web) ★13664 - A glossy Matrix collaboration client for the web. [TS, GNU Affero General Public License v3.0].
 - [Mattermost](https://github.com/mattermost/mattermost-server) ★39646 - Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. [TS, Other license].
 - [RelatedChat](https://github.com/relatedcode/Messenger) ★4763 - Messenger. [Swift, Unknown license].
