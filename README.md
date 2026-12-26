@@ -73,6 +73,7 @@ More:
 
 ### Note-taking / Personal Knowledge Management (Evernote alternatives)
 
+- **[Annapurna](https://github.com/ShashankS1011/Annapurna)** - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 These tools are designed to help individuals maintain control over their personal knowledge sphere. These platforms, offering an alternative to the popular Evernote service, enable users to record thoughts, capture information from various sources, and organize these snippets of knowledge in a way that best suits their unique cognitive and workflow preferences.
 
 - [Joplin](https://github.com/laurent22/joplin) ★57232 - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. [TS, Other license].
