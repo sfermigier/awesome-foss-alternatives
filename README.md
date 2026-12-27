@@ -258,6 +258,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 
 ### AI/LLM API Gateway (OpenAI, proprietary LLM API gateway alternatives)
 
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway. Apps keep an OpenAI, Anthropic or Gemini SDK and change the base URL. [Rust, MIT License].
 - [OpenPaths](https://openpaths.io) - Open source model router with universal API for LLMs. Route requests across multiple AI providers with a single unified endpoint.
 
 ### Backend-as-a-Service (Firebase alternatives)
