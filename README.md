@@ -42,6 +42,7 @@ The modern workplace often spans cities, countries, and even continents, making 
 - [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) ★9284 - Complete open source web conferencing system. [JS, GNU Lesser General Public License v3.0].
 - [Element Call](https://github.com/vector-im/element-call) ★1028 - Group calls powered by Matrix. [TS, GNU Affero General Public License v3.0].
 - [Galene](https://github.com/jech/galene) ★1438 - The Galène videoconference server. [Go, MIT License].
+- [hngt](https://github.com/kuroi17/hangout) ★1 - Zero-account public video hangout directory and retro 2001 desktop-style lobby with instant WebRTC rooms. [JS, MIT License].
 - [Jitsi Meet](https://github.com/jitsi/jitsi-meet) ★30253 - Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. [TS, Apache License 2.0].
 
 ### Meeting Notes (Otter, Fireflies, Fathom alternatives)
