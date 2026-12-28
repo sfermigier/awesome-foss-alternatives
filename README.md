@@ -51,6 +51,7 @@ Self-hosted tools that record meetings, produce transcripts and summaries, and k
 - [Botik](https://github.com/777genius/discord-meeting-assistant) ★3 - Self-hosted Discord meeting assistant that records voice calls, posts transcripts and summaries, and answers questions about the meeting. [TS, Apache License 2.0].
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) ★1 - Linux desktop app that records both sides of any online meeting without a bot joining the call, and transcribes it locally with Whisper. [🐍, MIT License].
 - [Escriba](https://github.com/AlvaroGarrido10/escriba) ★0 - Chrome extension that records meetings in the browser (tab audio and microphone), transcribes them with your own Gemini API key and writes minutes. No server of its own. [JS, MIT License].
+- [Tingo](https://github.com/tancheng33/tingo) ★68 - Mac and Windows app that keeps recordings on the computer, transcribes meetings locally and links minutes generated with Ollama to the audio.
 
 ### Knowledge Bases (Notion alternatives)
 
