@@ -240,6 +240,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 - [Dokku](https://github.com/dokku/dokku) ★32230 - A docker-powered PaaS that helps you build and manage the lifecycle of applications. [Shell, MIT License].
 - [France Nuage](https://github.com/France-Nuage/plateforme) ★55 - Sovereign open-source cloud platform: managed hosting of open-source apps and S3-compatible storage. [TS, Server Side Public License v1].
 - [Peon](https://github.com/Peon-sh/Peon) ★104 - Open-source self-hostable Docker PaaS (Vercel/Heroku alternative) with project RBAC, audit logs, and MCP. [TS, MIT License].
+- [Shipkeep](https://github.com/shipkeepdev/shipkeep) ★12 - Deploy applications from GitHub and operate databases on servers you own. [TS, Apache License 2.0].
 
 ### User authentication (Auth0 alternatives)
 
