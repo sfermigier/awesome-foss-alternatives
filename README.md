@@ -116,6 +116,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 
 - [Crater](https://github.com/crater-invoice/crater) ★8363 - Open Source Invoicing Solution for Individuals & Businesses. [PHP, GNU Affero General Public License v3.0].
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ★10604 - A source-available invoice, quote, project and time-tracking app built with Laravel. [PHP, Other license].
+- [OpenLMNP](https://github.com/manganate006/openlmnp) ★27 - Self-hosted accounting for French furnished rentals (LMNP): depreciation schedules, FEC accounting export and the 2031/2033 tax return forms. [PHP, GNU Affero General Public License v3.0].
 - [SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) ★990 - Simple and elegant invoicing solution. [PHP, MIT License].
 
 ### Point of Sale (Square POS / Clover alternatives)
