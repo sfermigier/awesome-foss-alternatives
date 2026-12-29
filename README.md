@@ -123,6 +123,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 - [Open Source POS](https://github.com/opensourcepos/opensourcepos) ★4525 - Web-based point of sale software for stores, with inventory, reporting and CodeIgniter/MySQL deployment. [PHP, Other license].
 - [NexoPOS](https://github.com/Blair2004/NexoPOS) ★1310 - Laravel-based POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports and modular extensions. [PHP, GNU General Public License v3.0].
 - [Posnic POS](https://github.com/Posnic/POS) ★23 - Offline-first open source POS and billing software for retail shops and restaurants, with desktop packages, self-hosted setup and optional cloud services. Website: <https://www.posnic.com/>. [JS, GNU Affero General Public License v3.0].
+- [ubiPos](https://github.com/ubden/ubiPos) ★0 - Point of sale for cafés and restaurants that runs on a computer in the venue, with floor plan, kitchen display, split bills, QR menu and stock. Website: <https://ubden.github.io/ubiPos/>. [TypeScript, GNU Affero General Public License v3.0].
 
 ### ERP (SAP Alternatives)
 
