@@ -302,6 +302,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 - [KubeStellar Console](https://github.com/kubestellar/console) ★154 - Multi-cluster Kubernetes dashboard with real-time observability, compliance monitoring, and AI-powered operations across edge and cloud clusters. CNCF project. [Go/TS, Apache License 2.0].
 - [VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) ★2532 - Fast and easy to use database for logs, which can efficiently handle terabytes of logs. [Go, Apache License 2.0].
 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ★18130 - Fast, cost-effective monitoring solution and time series database. [Go, Apache License 2.0].
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js read-only server inspection UI for live logs, listening ports, processes, resource usage, and SQLite databases. Localhost-bound by default. [JS, MIT License].
 
 ### Data pipeline / ETL (Fivetran, Airflow alternatives)
 
