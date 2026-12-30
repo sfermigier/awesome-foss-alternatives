@@ -162,6 +162,10 @@ Platforms for collecting, organizing, and prioritizing customer feedback, featur
 - [Stayput](https://github.com/keenanlk/stayput) ★1 - Browser-based toolkit with PDF tools (merge, split, compress, sign, protect, unlock, page numbers) plus image, video and audio tools. Everything runs in the tab, so files are not uploaded; it needs no account and works offline after the first visit. Website: <https://stayput.dev>. [TS, MIT].
 - [Nyxiontech PDF Tools](https://github.com/jurecki007/nyxiontech-tools) ★0 - Browser-based PDF and image toolkit: merge, split, compress, sign, fill forms, redact, convert, and OCR in English and Polish. Everything runs in the tab, so files are not uploaded, and it needs no account. A Windows desktop build runs the same tools without a network. Website: <https://tools.nyxiontech.com>. [TS, GNU Affero General Public License v3.0].
 
+### Product mockups (Placeit alternatives)
+
+- [Mogup](https://github.com/icons8/mogup) ★2 - Desktop 3D mockup editor for packaging, apparel, stationery and devices. Put a logo, image or PDF page on an object, set materials, light and camera, export PNG or JPG. Works by hand or with your own AI agent (Claude Code, Codex, Gemini). [JS, Apache License 2.0].
+
 ### Document Management / ECM (Documentum alternatives)
 
 - [Alfresco](https://github.com/Alfresco/alfresco-content-app) ★205 - Alfresco Content Application. [TS, GNU Lesser General Public License v3.0].
