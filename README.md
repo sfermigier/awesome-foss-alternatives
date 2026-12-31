@@ -259,13 +259,13 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 ### AI/LLM API Gateway (OpenAI, proprietary LLM API gateway alternatives)
 
 - [OpenPaths](https://openpaths.io) - Open source model router with universal API for LLMs. Route requests across multiple AI providers with a single unified endpoint.
+- [Manifest](https://github.com/mnfst/manifest) ★7641 - Self-hosted LLM gateway: one OpenAI-compatible endpoint for API keys, subscriptions and local models, with routing, fallbacks and cost tracking. [TS, MIT License].
 
 ### Backend-as-a-Service (Firebase alternatives)
 
 - [Appwrite](https://github.com/appwrite/appwrite) ★58143 - Build like a team of hundreds_. [TS, BSD 3-Clause "New" or "Revised" License].
 - [Nhost](https://github.com/nhost/nhost) ★9392 - The Open Source Firebase Alternative with GraphQL. [TS, MIT License].
 - [Supabase](https://github.com/supabase/supabase) ★115151 - The open source Firebase alternative. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. [TS, Apache License 2.0].
-- [Manifest](https://github.com/mnfst/manifest) ★7641 - 🦚 The 1-file backend. [TS, MIT License].
 
 ### Push notifications (OneSignal alternatives)
 
