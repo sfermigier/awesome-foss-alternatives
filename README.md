@@ -80,6 +80,7 @@ These tools are designed to help individuals maintain control over their persona
 - [Logseq](https://github.com/logseq/logseq) ★45650 - A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: http://trello.com/b/8txSM12G/roadmap. [Clojure, GNU Affero General Public License v3.0].
 - [NoteGen](https://github.com/codexu/note-gen) ★13031 - A local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI. [TS/Rust, GNU General Public License v3.0].
 - [Notesnook](https://github.com/streetwriters/notesnook) ★14953 - A fully open source & end-to-end encrypted note taking alternative to Evernote. [TS, GNU General Public License v3.0].
+- [OmniVault](https://github.com/webtools-dotcom/OmniVault) - Local-first notes, links, screenshots and files in nested folders, synced directly between Windows and Android over your own Wi-Fi. No account or server. [Rust/TS, MIT License].
 - [SiYuan](https://github.com/siyuan-note/siyuan) ★47279 - A privacy-first, self-hosted, fully open source personal knowledge management software, written in typescript and golang. [TS, GNU Affero General Public License v3.0].
 - [qnote](https://github.com/Omibranch/qnote) - Minimal frameless notepad for Linux with Markdown preview, real PDF export via Typst, OCR, and automatic version history. Built with Tauri 2 (Rust). Available on AUR. [Rust/TS, MIT].
 
