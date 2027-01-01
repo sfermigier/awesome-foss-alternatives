@@ -141,6 +141,10 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 - [Warpdrive](https://github.com/sneg55/warpdrive) ★927 - Self-hosted CRM for business development: sales pipeline, deal workspace, contacts, and two-way Gmail sync. Alternative to Pipedrive. [TS, MIT License].
 - [Relaticle](https://github.com/relaticle/relaticle) ★1855 - Open-source CRM with a built-in AI assistant and an MCP server for AI agents. Self-host with Docker. Alternative to HubSpot and Attio. [PHP, GNU Affero General Public License v3.0].
 
+### Sales Outreach / Cold Email (Apollo, Instantly, lemlist alternatives)
+
+- [Splee](https://github.com/Iweisc/splee) ★35 - Self-hosted AI SDR: finds companies and decision makers from your website, writes and sends cold emails from your own mailboxes, and drafts replies. Needs a Claude subscription or Anthropic API key. Self-host with Docker. [Rust, GNU Affero General Public License v3.0].
+
 ### Revenue Intelligence / Product-Led Sales (Pocus, Common Room alternatives)
 
 Tools that turn product-usage data into buying, expansion, and churn signals and route the warmest accounts to sales. Alternatives to proprietary PLG-signal platforms such as Pocus and Common Room.
