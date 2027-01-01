@@ -342,6 +342,7 @@ These tools provide a ready-made foundation for building SaaS applications, offe
 
 - [Kodama](https://github.com/optimiware/kodama) ★2 - API-first, multi-tenant software factory that runs containerized coding agents and pipelines with role-inbox human approvals, OIDC RBAC, a model gateway, and gitolite-style Git access rules. [Go, Apache License 2.0].
 - [Orbi](https://github.com/orbi-build/orbi) ★258 - Turns labeled GitHub Issues into pull requests: a coding agent implements and tests the change, a separate AI session reviews it, and a merge gate checks CI before merging. [🐍, GNU Affero General Public License v3.0].
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent) ★2304 - Native Rust autonomous AI coding agent with CLI, Ratatui TUI, Tauri v2 desktop app, MCP server/client, ACP and chat gateway; runs without Python or Node.js. [🦀, MIT License].
 
 
 ## Other lists of free / open source software
