@@ -93,6 +93,7 @@ The way we organize and manage our tasks has a significant impact on productivit
 - [WeKan](https://github.com/wekan/wekan) ★21175 - The Open Source kanban (built with Meteor). Keep variable/table/field names camelCase. For translations, only add Pull Request changes to wekan/i18n/en.i18n.json , other translations are done at https://app.transifex.com/wekan/wekan only. [JS, MIT License].
 - [Super Productivity](https://github.com/johannesjo/super-productivity) ★23799 - Advanced todo list app with integrated timeboxing, time tracking, and Jira/GitHub/GitLab integration. [TS, MIT License].
 - [MonoMap](https://github.com/tehnika-mk/monomap) ★1 - Keyboard-first, local-first mind map and kanban board web app that runs entirely in the browser. [TypeScript, MIT License].
+- [Mutoscope](https://github.com/zazsbrain/mutoscope) ★0 - Offline 3D card deck for tracking projects, delivered as one HTML file that needs no account and keeps data in your browser. [HTML/JS, MIT License].
 
 ### Scheduling / Appointment Booking (Calendly alternatives)
 
@@ -140,6 +141,7 @@ Self-hostable alternatives to Calendly and similar scheduling tools, letting ind
 - [EspoCRM](https://github.com/espocrm/espocrm) ★3638 - EspoCRM – Open Source CRM Application. [PHP, GNU Affero General Public License v3.0].
 - [Warpdrive](https://github.com/sneg55/warpdrive) ★927 - Self-hosted CRM for business development: sales pipeline, deal workspace, contacts, and two-way Gmail sync. Alternative to Pipedrive. [TS, MIT License].
 - [Relaticle](https://github.com/relaticle/relaticle) ★1855 - Open-source CRM with a built-in AI assistant and an MCP server for AI agents. Self-host with Docker. Alternative to HubSpot and Attio. [PHP, GNU Affero General Public License v3.0].
+- [Tilty 3D](https://github.com/zazsbrain/tilty-3d) ★0 - Self-hosted CRM with Board, 3D, and Library views and a daily follow-up list, running on PHP and JSON files without a database. [PHP, MIT License].
 
 ### Revenue Intelligence / Product-Led Sales (Pocus, Common Room alternatives)
 
